@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+asyncpg
+python-dotenv
+httpx
+redis
+python-multipart
+PyPDF2
+Pillow
+PyMuPDF
+google-generativeai
+# Optional local GGUF provider without Ollama.
+# Install only when LOCAL_MODEL_PATH is configured.
+# llama-cpp-python

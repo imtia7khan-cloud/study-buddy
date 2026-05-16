@@ -1,0 +1,64 @@
+{
+  "$schema": "https://continue.dev/schema.json",
+  "models": [
+    {
+      "title": "Qwen Coder Pro",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:7b",
+      "apiBase": "http://localhost:11434",
+      "contextLength": 32768,
+      "roles": ["chat", "edit", "apply", "summarize"]
+    }
+  ],
+
+  "tabAutocompleteModel": {
+    "title": "Qwen Fast AutoComplete",
+    "provider": "ollama",
+    "model": "qwen2.5-coder:1.5b",
+    "apiBase": "http://localhost:11434"
+  },
+
+  "embeddingsProvider": {
+    "provider": "ollama",
+    "model": "nomic-embed-text",
+    "apiBase": "http://localhost:11434"
+  },
+
+  "customCommands": [
+    {
+      "name": "fix",
+      "prompt": "You are an expert senior software engineer. Find syntax bugs, logical bugs, performance issues, and security issues in the selected code. Return corrected production-ready code."
+    },
+    {
+      "name": "explain",
+      "prompt": "Explain this code in very simple developer language step by step."
+    },
+    {
+      "name": "optimize",
+      "prompt": "Optimize this code for speed, readability, and production use. Return full improved code."
+    },
+    {
+      "name": "fastapi",
+      "prompt": "Convert or generate this as professional FastAPI backend code with proper routers, models, validation, and clean structure."
+    },
+    {
+      "name": "react",
+      "prompt": "Convert or generate this as modern React/NextJS production-ready component with clean UI and best practices."
+    },
+    {
+      "name": "sql",
+      "prompt": "Write or optimize PostgreSQL query, schema, indexes, joins, and performance improvements professionally."
+    }
+  ],
+
+  "slashCommands": [
+    {
+      "name": "commit",
+      "description": "Generate commit message"
+    },
+    {
+      "name": "share",
+      "description": "Export session"
+    }
+  ]
+}

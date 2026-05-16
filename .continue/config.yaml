@@ -1,0 +1,24 @@
+name: Local Qwen Dev Assistant
+
+models:
+  - name: Qwen Pro
+    provider: ollama
+    model: qwen2.5-coder:7b
+    apiBase: http://127.0.0.1:11434
+    roles:
+      - chat
+      - edit
+      - apply
+
+tabAutocompleteModel:
+  name: Qwen AutoComplete
+  provider: ollama
+  model: qwen2.5-coder:1.5b
+  apiBase: http://127.0.0.1:11434
+
+context:
+  - provider: code
+  - provider: diff
+  - provider: terminal
+  - provider: problems
+  - provider: folder
